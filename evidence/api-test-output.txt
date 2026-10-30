@@ -1,0 +1,14 @@
+PASS  HAPPY: create valid appointment  (expected 201, actual 201)
+PASS  ADVERSE 1: missing name  (expected 422, actual 422)
+PASS  ADVERSE 2: start time in the past  (expected 422, actual 422)
+PASS  ADVERSE 3: service not in list  (expected 422, actual 422)
+PASS  ADVERSE 4: malformed JSON  (expected 400, actual 400)
+PASS  ADVERSE 5: no role (unauthenticated)  (expected 401, actual 401)
+PASS  ADVERSE 6: student opens review queue (unauthorized)  (expected 403, actual 403)
+PASS  ADVERSE 7: unknown appointment  (expected 404, actual 404)
+PASS  HAPPY: cancel appointment  (expected 200, actual 200)
+PASS  ADVERSE 8: cancel twice  (expected 409, actual 409)
+PASS  ADVERSE 9: student resolves a review item  (expected 403, actual 403)
+PASS  ADVERSE 10: students cannot see lastError field  (expected 200, actual 200)
+
+12/12 passed  -  2026-10-30T05:46:23.618Z
