@@ -3,6 +3,7 @@ const store = require('./store');
 const { sendReminder } = require('./sender');
 const { notifyRole } = require('./notifier');
 const { log } = require('./logger');
+const outbox = require('./secure/outbox'); // Week 14: optional encrypted hand-off
 
 // Status flow:
 //   scheduled -> reminded
@@ -26,6 +27,7 @@ function processOne(a, now) {
     a.status = 'reminded';
     a.lastError = null;
     log('reminder_sent', { ...base, attempt: a.attempts });
+    outbox.publish(a); // no-op unless SECURE_RECEIVER_URL is set
   } catch (err) {
     a.lastError = err.message;
     if (err.kind === 'PERMANENT' || a.attempts >= cfg.MAX_ATTEMPTS) {

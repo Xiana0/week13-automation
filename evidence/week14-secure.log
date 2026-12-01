@@ -1,0 +1,11 @@
+{"ts":"2026-12-01T01:29:27.479Z","event":"secure_message_accepted","messageId":"0b59afa0-975d-4ae5-8d60-b6ef39b80146","correlationId":"cid-demo-1"}
+{"ts":"2026-12-01T01:29:27.497Z","event":"secure_message_rejected","reason":"missing or wrong api token"}
+{"ts":"2026-12-01T01:29:27.504Z","event":"secure_message_rejected","reason":"missing or wrong api token"}
+{"ts":"2026-12-01T01:29:27.512Z","event":"secure_message_rejected","reason":"authentication failed (altered message or wrong key)","messageId":"5637dc2e-7624-4171-84dc-d0b9ca3dcc12","correlationId":"cid-demo-1"}
+{"ts":"2026-12-01T01:29:27.519Z","event":"secure_message_rejected","reason":"authentication failed (altered message or wrong key)","messageId":"1f7fdc67-4d2b-47fe-b97b-1d31901abd99","correlationId":"cid-demo-1"}
+{"ts":"2026-12-01T01:29:27.525Z","event":"secure_message_accepted","messageId":"d9edc259-ee94-4eed-a16c-f3bdda92b699","correlationId":"cid-demo-1"}
+{"ts":"2026-12-01T01:29:27.533Z","event":"secure_message_rejected","reason":"message id already used","messageId":"d9edc259-ee94-4eed-a16c-f3bdda92b699","correlationId":"cid-demo-1"}
+{"ts":"2026-12-01T01:29:27.539Z","event":"secure_message_rejected","reason":"timestamp outside allowed window","messageId":"f72ec043-c49b-4714-bb94-9248526e58d3"}
+{"ts":"2026-12-01T01:29:27.547Z","event":"secure_message_rejected","reason":"authentication failed (altered message or wrong key)","messageId":"8fa0bc55-8e1a-43df-b12a-506cb9055aef"}
+{"ts":"2026-12-01T01:29:27.555Z","event":"secure_message_rejected","reason":"body too large"}
+{"ts":"2026-12-01T01:29:27.562Z","event":"secure_message_rejected","reason":"malformed json"}

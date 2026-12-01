@@ -1,0 +1,16 @@
+PASS  HAPPY: valid encrypted message over HTTPS  (expected 200, actual 200)
+PASS  HAPPY: only minimized fields stored (no student name)  (expected ok, actual ok)
+PASS  ADVERSE 1: missing API token  (expected 401, actual 401)
+PASS  ADVERSE 2: wrong API token  (expected 401, actual 401)
+PASS  ADVERSE 3: altered ciphertext  (expected 400, actual 400)
+PASS  ADVERSE 4: altered header (timestamp changed)  (expected 400, actual 400)
+PASS  ADVERSE 5: replayed message (same id twice) - 1st ok  (expected 200, actual 200)
+PASS  ADVERSE 5: replayed message - 2nd rejected  (expected 409, actual 409)
+PASS  ADVERSE 6: expired message (2 min old)  (expected 400, actual 400)
+PASS  ADVERSE 7: encrypted with the wrong key  (expected 400, actual 400)
+PASS  ADVERSE 8: oversized body (10 KB)  (expected 413, actual 413)
+PASS  ADVERSE 9: malformed JSON  (expected 400, actual 400)
+PASS  ADVERSE 10: client without the trusted certificate refuses to connect  (expected TLS_ERROR, actual TLS_ERROR)
+PASS  LOG CHECK: logs contain no key, token, or student name  (expected clean, actual clean)
+
+14/14 passed  -  2026-11-10T11:41:30.114Z  -  Node v22.22.2

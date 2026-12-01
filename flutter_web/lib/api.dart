@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 // Not a secret: the address of the local test API.
-const apiBase = 'http://localhost:3000';
+const apiBase = 'https://localhost:3000';
 
 const services = ['Registrar consultation', 'Advising', 'Scholarship inquiry'];
 
