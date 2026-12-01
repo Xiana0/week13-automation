@@ -1,4 +1,7 @@
 const http = require('http');
+const https = require('https');
+const fs = require('fs');
+const path = require('path');
 const cfg = require('./config');
 const store = require('./store');
 const scheduler = require('./scheduler');
@@ -91,7 +94,24 @@ const server = http.createServer(async (req, res) => {
 });
 
 if (require.main === module) {
-  server.listen(cfg.PORT, () => log('server_started', { port: cfg.PORT, demoMode: cfg.DEMO_MODE }));
+  const keyPath = process.env.TLS_KEY_FILE || 'certs/key.pem';
+  const certPath = process.env.TLS_CERT_FILE || 'certs/cert.pem';
+
+  const key = fs.readFileSync(path.resolve(keyPath));
+  const cert = fs.readFileSync(path.resolve(certPath));
+
+  const secureServer = https.createServer({ key, cert }, async (req, res) => {
+  server.emit('request', req, res);
+});
+  secureServer.listen(cfg.PORT, () => {
+    log('server_started', {
+      port: cfg.PORT,
+      https: true,
+      demoMode: cfg.DEMO_MODE
+    });
+  });
+
   scheduler.start();
 }
+
 module.exports = server;

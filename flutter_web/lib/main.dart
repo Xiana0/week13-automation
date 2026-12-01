@@ -21,7 +21,10 @@ class _Dest {
 
 // ---------------------------------------------------------------- shell
 class Shell extends StatefulWidget {
-  const Shell({super.key});
+  final Api Function(String role)? apiFactory;
+
+  const Shell({super.key, this.apiFactory});
+
   @override
   State<Shell> createState() => _ShellState();
 }
@@ -29,7 +32,7 @@ class Shell extends StatefulWidget {
 class _ShellState extends State<Shell> {
   String role = 'student';
   int index = 0;
-  late Api api = Api(role);
+  late Api api = widget.apiFactory?.call(role) ?? Api(role);
 
   List<_Dest> get dests => [
         const _Dest('Appointments', Icons.event),
@@ -90,7 +93,7 @@ class _ShellState extends State<Shell> {
               ],
               onChanged: (v) => setState(() {
                 role = v!;
-                api = Api(role);
+                api = widget.apiFactory?.call(role) ?? Api(role);
                 if (index >= dests.length) index = 0;
               }),
             ),

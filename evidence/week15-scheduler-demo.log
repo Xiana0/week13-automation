@@ -1,0 +1,8 @@
+{"ts":"2026-12-01T02:39:24.071Z","event":"reminder_sent","correlationId":"a46e873b-2ee6-46a5-98ef-3be7c37e6d5e","appointmentId":1,"attempt":1}
+{"ts":"2026-12-01T02:39:24.075Z","event":"delivery_failed_will_retry","correlationId":"cbaf297d-e4c6-4857-abf9-3fc2cedfc672","appointmentId":2,"attempt":1,"errorKind":"TRANSIENT","error":"Network timeout","retryAt":"2026-12-01T03:39:55.068Z"}
+{"ts":"2026-12-01T02:39:24.076Z","event":"routed_to_manual_review","correlationId":"a7788a88-6784-4dbc-989b-42f03de23dcb","appointmentId":3,"attempt":1,"errorKind":"PERMANENT","error":"Invalid contact: address rejected"}
+{"ts":"2026-12-01T02:39:24.077Z","event":"role_notified","correlationId":"a7788a88-6784-4dbc-989b-42f03de23dcb","appointmentId":3,"role":"staff","reason":"permanent delivery failure"}
+{"ts":"2026-12-01T02:39:24.078Z","event":"appointment_expired","correlationId":"10e7a2ad-05d7-46f8-9b19-eb82f9d2d65f","appointmentId":4,"attempts":0}
+{"ts":"2026-12-01T02:39:24.081Z","event":"reminder_sent","correlationId":"cbaf297d-e4c6-4857-abf9-3fc2cedfc672","appointmentId":2,"attempt":2}
+{"ts":"2026-12-01T03:09:50.723Z","event":"receiver_started","port":3443,"https":true}
+{"ts":"2026-12-01T03:11:45.423Z","event":"secure_message_accepted","messageId":"c158a0ff-6b40-40aa-9f6f-49d08d1f9fe8","correlationId":"3c61ad40-b8c6-488a-a317-18699fbd9e2b"}

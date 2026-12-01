@@ -1,0 +1,12 @@
+WEEK 15 END-TO-END SECURE DELIVERY TEST
+Date: 2026-12-01
+
+Main server:
+appointment_created
+reminder_sent
+secure_publish_ok (HTTP 200)
+
+Secure receiver:
+secure_message_accepted
+
+Result: PASSED

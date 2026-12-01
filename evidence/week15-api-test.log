@@ -1,0 +1,2 @@
+{"ts":"2026-12-01T02:22:37.249Z","event":"appointment_created","correlationId":"bf7a1dcc-43cd-4091-b102-498ab05027f3","appointmentId":1}
+{"ts":"2026-12-01T02:22:37.281Z","event":"appointment_cancelled","correlationId":"bf7a1dcc-43cd-4091-b102-498ab05027f3","appointmentId":1}

@@ -22,4 +22,12 @@ module.exports = {
   BACKOFF_MS: [num('BACKOFF_1_MS', 30 * 1000), num('BACKOFF_2_MS', 2 * 60 * 1000)],
   DEMO_MODE: process.env.DEMO_MODE === 'true',
   SERVICES: ['Registrar consultation', 'Advising', 'Scholarship inquiry'],
+
+  // ---- Week 14: secure channel to the notification receiver (all optional) ----
+  SECURE_RECEIVER_URL: process.env.SECURE_RECEIVER_URL || '', // e.g. https://localhost:3443/messages
+  RECEIVER_PORT: num('RECEIVER_PORT', 3443),
+  MSG_KEY: process.env.MSG_KEY || '',             // 32 random bytes, base64 (secret)
+  RECEIVER_TOKEN: process.env.RECEIVER_TOKEN || '', // shared API token (secret)
+  TLS_KEY_FILE: process.env.TLS_KEY_FILE || '',
+  TLS_CERT_FILE: process.env.TLS_CERT_FILE || '',   // also used by the sender to trust the receiver
 };

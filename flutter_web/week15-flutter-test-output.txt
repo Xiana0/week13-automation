@@ -1,0 +1,6 @@
+﻿00:00 +0: loading C:/Users/User/Documents/appointment-automation/appointment-automation/flutter_web/test/widget_test.dart
+00:00 +0: Appointment form shows required field errors
+00:02 +1: Appointment form rejects names longer than 80 characters
+00:02 +2: Student sees Appointments and New navigation
+00:03 +3: Staff can see the Review queue navigation
+00:03 +4: All tests passed!
